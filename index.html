@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="calculator">
+    <div id="display" class="display">0</div>
+    <div class="keypad">
+      <button data-action="clear" class="key key-function">C</button>
+      <button data-action="sign" class="key key-function">+/-</button>
+      <span class="key key-spacer"></span>
+      <button data-action="operator" data-operator="DIVIDE" class="key key-operator">&divide;</button>
+
+      <button data-action="digit" data-digit="7" class="key">7</button>
+      <button data-action="digit" data-digit="8" class="key">8</button>
+      <button data-action="digit" data-digit="9" class="key">9</button>
+      <button data-action="operator" data-operator="MULTIPLY" class="key key-operator">&times;</button>
+
+      <button data-action="digit" data-digit="4" class="key">4</button>
+      <button data-action="digit" data-digit="5" class="key">5</button>
+      <button data-action="digit" data-digit="6" class="key">6</button>
+      <button data-action="operator" data-operator="SUBTRACT" class="key key-operator">&minus;</button>
+
+      <button data-action="digit" data-digit="1" class="key">1</button>
+      <button data-action="digit" data-digit="2" class="key">2</button>
+      <button data-action="digit" data-digit="3" class="key">3</button>
+      <button data-action="operator" data-operator="ADD" class="key key-operator">+</button>
+
+      <button data-action="digit" data-digit="0" class="key key-zero">0</button>
+      <button data-action="decimal" class="key">.</button>
+      <button data-action="equals" class="key key-equals">=</button>
+    </div>
+  </div>
+  <script src="calculator.js"></script>
+</body>
+</html>
